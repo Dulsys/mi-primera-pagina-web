@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mi primera página</title>
+
+  <style>
+.animar {
+  animation: aparecer 2s ease-in-out;
+}
+@keyframes aparecer {
+  from { 
+    opacity: 0; 
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1; 
+    transform: scale(1);  
+  }
+}
+    body{
+        background-color: #00008B
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    h1 {
+        color: #008B8B;
+    }
+
+    p {
+        color: #DC143C;
+        font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="cambiarTexto()">Haz clic aqui</button>
+
+  <p id="mensaje">Este texto va a cambiar.</p>
+
+  <h1>Hola mundo 🌎</h1>
+  <p>Soy Dulce y estoy aprendiendo a programar.</p>
+  <p>Este es mi primer proyecto en programación.</p>
+
+  <script>
+    function cambiarTexto() {
+        document.getElementById("mensaje").innerHTML = "¡A poco siiii! Ya me creo la más pro. 🚀";
+        mensaje.classList.add("animar");
+    }
+  </script>
+</body>
+</html>
